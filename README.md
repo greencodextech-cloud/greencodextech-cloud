@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/gc_logo.jpg" alt="GreenCodeX Technologies Logo" width="600"/>
+  <img src="assets/gc_logo_jpg" alt="GreenCodeX Technologies Logo" width="600"/>
 </p>
 
 # GreenCodeX Technologies
